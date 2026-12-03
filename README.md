@@ -1,6 +1,6 @@
 # HWP240yes
 
-荣耀平板 **HES-W00（MagicOS 11）** 的临时 Root 工具（HWP240yes），通过 CVE-2026-99491 获取临时 root 并加载 KernelSU（LKM 晚加载），仅本次开机有效。
+HONOR WIN Pad **HES-W00（MagicOS 11）** 的临时 Root 工具 ，通过 CVE-2026-99491 获取临时 root 并加载 KernelSU（LKM 晚加载），仅本次开机有效。
 
 ## 适配版本
 
