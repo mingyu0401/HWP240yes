@@ -1,6 +1,7 @@
 # HWP240yes
 
 HONOR WIN Pad **HES-W00（MagicOS 11）** 的临时 Root 工具 ，通过 CVE-2026-99491 获取临时 root 并加载 KernelSU（LKM 晚加载），仅本次开机有效。
+交流群： 923820659 内有最新文件
 
 ## 适配版本
 
@@ -8,6 +9,8 @@ HONOR WIN Pad **HES-W00（MagicOS 11）** 的临时 Root 工具 ，通过 CVE-20
 
 - MagicOS 11.0.0.112
 - MagicOS 11.0.0.117
+- MagicOS 11.0.0.125（目前最新）
+
 
 ## 声明
 
