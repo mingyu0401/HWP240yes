@@ -8,6 +8,8 @@ HONOR WIN Pad **HES-W00（MagicOS 11）** 的临时 Root 工具 ，通过 CVE-20
 
 - MagicOS 11.0.0.112
 - MagicOS 11.0.0.117
+- MagicOS 11.0.0.125（目前最新）
+
 
 ## 声明
 
