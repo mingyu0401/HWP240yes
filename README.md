@@ -23,6 +23,14 @@
 - 安装 [Shizuku](https://shizuku.rikka.app/download/) 并授权本应用（通过无线调试启动服务）
 - 安装 KernelSU 管理器：官方版 / KernelSU-Next / SukiSU Nova 任选其一
 
+## 致谢
+
+- **@hawyn** — 99491 提权链与 kit 组件（exp / su / ko_patch）的本源
+- **@青木信史（HyperBreak）** — 99491 profile 数据与方法论
+- **feiguang-ai** — fgroot 符号抽取工具，各内核符号表由此而来
+- **99491 相关研究人员** — 漏洞的发现与公开
+- **[KernelSU](https://github.com/tiann/KernelSU)** / **[Shizuku](https://github.com/RikkaApps/Shizuku)** / **[Stellar](https://github.com/roro2239/Stellar)** — 内核模块、shell 通道与开机自启
+
 ## 声明
 
 - 本人兴趣之作，仅适配 Win Pad（HES-W00），其他机型请自行寻找相关软件。
