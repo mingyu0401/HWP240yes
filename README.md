@@ -1,38 +1,38 @@
 # HWP240yes
 
-荣耀平板 **HES-W00（MagicOS 11）** 的临时 Root 工具。Root 仅本次开机有效，重启后需重新执行。
+A temporary root tool for the HONOR tablet **HES-W00 (MagicOS 11)**. Root is valid only for the current boot; run this tool again after every reboot.
 
-## 下载
+## Download
 
-到 [Releases](https://github.com/mingyu0401/HWP240yes/releases) 下载最新 APK。
+Download the latest APK from [Releases](https://github.com/mingyu0401/HWP240yes/releases).
 
-## 适配版本
+## Supported versions
 
-| 系统版本 | 可选提权方法 |
+| System version | Available root methods |
 | --- | --- |
 | MagicOS 11.0.0.112 | 99491 |
 | MagicOS 11.0.0.117 | 99491 |
-| MagicOS 11.0.0.125（最新） | 99233 / 99235 / 99490 / 99491 |
+| MagicOS 11.0.0.125 (latest) | 99233 / 99235 / 99490 / 99491 |
 
-默认 99233。使用 99491 时蓝牙可能短暂掉线，重启后恢复。
+Default is 99233. With 99491, Bluetooth may drop briefly and recovers after a reboot.
 
-## 使用前提
+## Prerequisites
 
-- 安装 [Shizuku](https://shizuku.rikka.app/download/) 并授权本应用（通过无线调试启动服务）
-- 安装 KernelSU 管理器：官方版 / KernelSU-Next / SukiSU Nova 任选其一
+- Install [Shizuku](https://shizuku.rikka.app/download/) and authorize this app (start the service via wireless debugging)
+- Install a KernelSU manager: choose one of the official edition / KernelSU-Next / SukiSU Nova
 
-## 致谢
+## Credits
 
-- **@hawyn** — 99491 提权链与 kit 组件（exp / su / ko_patch）的本源
-- **@青木信史（HyperBreak）** — 99491 profile 数据与方法论
-- **feiguang-ai** — fgroot 符号抽取工具，各内核符号表由此而来
-- **99491 相关研究人员** — 漏洞的发现与公开
-- **[KernelSU](https://github.com/tiann/KernelSU)** / **[Shizuku](https://github.com/RikkaApps/Shizuku)** / **[Stellar](https://github.com/roro2239/Stellar)** — 内核模块、shell 通道与开机自启
+- **@hawyn** — origin of the 99491 root chain and the kit components (exp / su / ko_patch)
+- **@青木信史 (HyperBreak)** — 99491 profile data and methodology
+- **feiguang-ai** — fgroot symbol extraction tool; the per-kernel symbol tables are generated from it
+- **Researchers behind 99491** — discovery and public disclosure of the vulnerability
+- **[KernelSU](https://github.com/tiann/KernelSU)** / **[Shizuku](https://github.com/RikkaApps/Shizuku)** / **[Stellar](https://github.com/roro2239/Stellar)** — kernel module, shell channel and auto-start on boot
 
-## 声明
+## Disclaimer
 
-- 本人兴趣之作，仅适配 Win Pad（HES-W00），其他机型请自行寻找相关软件。
-- 不改写分区、不解锁 Bootloader。
-- 催更不理。
+- A personal hobby project, adapted only for the Win Pad (HES-W00). For other devices, please look for suitable software on your own.
+- Does not modify partitions and does not unlock the bootloader.
+- Update requests will be ignored.
 
-仅供自有设备研究与学习使用，请遵守当地法律法规。
+For research and learning purposes on your own device only. Please comply with local laws and regulations.
