@@ -4,7 +4,7 @@ A temporary root tool for the HONOR tablet **HES-W00 (MagicOS 11)**. Root is val
 
 ## Download
 
-Download the latest APK from [Releases](https://github.com/mingyu0401/HWP240yes/releases).
+The APK is not uploaded to this repository.
 
 ## Supported versions
 
@@ -12,7 +12,7 @@ Download the latest APK from [Releases](https://github.com/mingyu0401/HWP240yes/
 | --- | --- |
 | MagicOS 11.0.0.112 | 99491 |
 | MagicOS 11.0.0.117 | 99491 |
-| MagicOS 11.0.0.125 (latest) | 99233 / 99235 / 99490 / 99491 |
+| MagicOS 11.0.0.125 (latest) | 99490 / 143466 / 99233 / 99235 / 143204 / 99491 |
 
 Default is 99233. With 99491, Bluetooth may drop briefly and recovers after a reboot.
 
@@ -24,10 +24,13 @@ Default is 99233. With 99491, Bluetooth may drop briefly and recovers after a re
 ## Credits
 
 - **@hawyn** — origin of the 99491 root chain and the kit components (exp / su / ko_patch)
-- **@青木信史 (HyperBreak)** — 99491 profile data and methodology
+- **@青木信史 (HyperBreak)** — origin of the 99233 / 99235 / 99490 root chains; only device/version adaptation was done here
+- **@v4bel / UAR** — discovery and public disclosure of CVE-2026-143204 and CVE-2026-143466: https://github.com/V4bel/UAR
+- **xplicit-dev / RebirthRoot** — CVE-2026-143204 Android exploitation reference: https://github.com/xplicit-dev/RebirthRoot
 - **feiguang-ai** — fgroot symbol extraction tool; the per-kernel symbol tables are generated from it
 - **Researchers behind 99491** — discovery and public disclosure of the vulnerability
-- **[KernelSU](https://github.com/tiann/KernelSU)** / **[Shizuku](https://github.com/RikkaApps/Shizuku)** / **[Stellar](https://github.com/roro2239/Stellar)** — kernel module, shell channel and auto-start on boot
+- **[KernelSU](https://github.com/tiann/KernelSU)** / **[Shizuku](https://github.com/RikkaApps/Shizuku)** / **[Stellar](https://github.com/roro2239/Stellar)** — kernel module, shell channel and auto-start on boot; the landscape side rail also follows KernelSU's UI
+- **ONextBox** — UI reference for the portrait bottom capsule bar
 
 ## Disclaimer
 
